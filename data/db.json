@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "id": "519d5a13-a4b9-4d93-b41d-a72350e4f8bc",
+      "name": "Admin",
+      "email": "honecsoftware@gmail.com",
+      "passwordHash": "089cbedd3905b5bd207e1102f65b88f2:33897a282683b8c604216c92b7b1e63a5eee38b0edff7b69f17ac4f87fba529ff5ae9b0abbdf351dcd5bb89500980d267ef6fdd0d753ae95fc8ce6f9b0e09848",
+      "role": "admin",
+      "createdAt": "2026-05-22T22:10:03.196Z"
+    }
+  ],
+  "messages": [],
+  "newsletter": [],
+  "meta": {
+    "schemaVersion": 2,
+    "createdAt": "2026-05-22T19:49:22.929Z"
+  }
+}

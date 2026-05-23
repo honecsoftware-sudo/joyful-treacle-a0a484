@@ -1,0 +1,10 @@
+{
+  "name": "honec-company-site",
+  "version": "2.0.0",
+  "description": "Honec Company frontend with structured Node backend.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test:backend": "node backend/scripts/smoke-test.js"
+  }
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Register or sign in to Honec Company.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="icons/HonecLogo (2).svg" type="image/x-icon">
+    <title>Honec Company | Account</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html" aria-label="Honec Company home">
+                <img src="icons/HonecLogo (2).svg" alt="Honec Company logo">
+            </a>
+            <button class="burger" type="button" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="aboutus.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li class="active"><a href="auth.html">Account</a></li>
+                    <li><a href="messages.html">Dashboard</a></li>
+                    <li class="btn"><a href="contacts.html">Contacts</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section class="page-hero container compact-hero">
+            <div>
+                <span class="eyebrow">Account</span>
+                <h1>Register or sign in.</h1>
+                <p>The first registered account becomes the admin. Admin users can open the dashboard, view messages, and check logs.</p>
+            </div>
+            <div class="contact-card account-help">
+                <h2>Current session</h2>
+                <p id="userBadge">Not logged in</p>
+                <a class="btn" href="messages.html">Open Dashboard</a>
+            </div>
+        </section>
+
+        <!-- Auth forms -->
+        <section class="feedback">
+            <div class="container auth-grid">
+
+                <form id="registerForm" class="auth-card">
+                    <span class="eyebrow">Sign up</span>
+                    <h2>Create account</h2>
+                    <div class="form-row">
+                        <label for="registerName">Name</label>
+                        <input id="registerName" name="name" type="text" placeholder="Your name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="registerEmail">Email</label>
+                        <input id="registerEmail" name="email" type="email" placeholder="Your email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="registerPassword">Password</label>
+                        <input id="registerPassword" name="password" type="password" placeholder="At least 6 characters" required>
+                    </div>
+                    <button type="submit">Register</button>
+                    <p class="form-status" aria-live="polite"></p>
+                </form>
+
+                <form id="loginForm" class="auth-card">
+                    <span class="eyebrow">Sign in</span>
+                    <h2>Login</h2>
+                    <div class="form-row">
+                        <label for="loginEmail">Email</label>
+                        <input id="loginEmail" name="email" type="email" placeholder="Your email" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="loginPassword">Password</label>
+                        <input id="loginPassword" name="password" type="password" placeholder="Your password" required>
+                    </div>
+                    <button type="submit">Login</button>
+                    <p class="form-status" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <img class="footer-logo" src="icons/HonecLogo (2).svg" alt="Honec Company logo">
+                <p>Dependable project planning, construction, renovation, and support services.</p>
+            </div>
+            <div>
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="contacts.html">Contacts</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Account</h3>
+                <p><a href="auth.html">Register or Login</a></p>
+                <p><a href="messages.html">Dashboard</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
